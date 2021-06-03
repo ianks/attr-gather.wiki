@@ -1,6 +1,6 @@
 You can customize how attr-gather will merge your results with configuration options.
 
-## :deep_merge
+## deep_merge
 
 ```ruby
 class EnhanceUserProfile
